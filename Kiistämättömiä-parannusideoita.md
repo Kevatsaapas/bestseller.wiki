@@ -1,0 +1,2 @@
+- Jos pisteitä syötetään missään vaiheessa numeroina, niin mikäli numeroissa voi käyttää desimaaleja, niin sekä piste että pilkku pitää hyväksyä
+- Syöttölomakkeissa joka toinen rivi saisi olla harmaa, mikäli opiskelijat syöttävät pisteitä vanhaan tapaan taulukonlaskentaan
